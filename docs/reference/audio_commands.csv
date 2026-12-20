@@ -1,0 +1,82 @@
+Command,Media,Native status,Event or note,ROM references
+$01,OGG,No reference found,,
+$02,OGG,No reference found,,
+$03,OGG,Mapped,"AT-AT body aim check 20, bank 0 $8F51",B0 $8F5B
+$04,OGG,Mapped,Hoth one shield left,L0 $ACB6
+$05,OGG,Mapped,First probe destroyed this game,B2 $92F3
+$06,OGG,Mapped,TIE enters pass-by range,"B2 $9441, B3 $86E3, B3 $9441"
+$07,OGG,Mapped,JEDI award except third letter,B1 $95C3
+$08,OGG,Mapped,"Full transmission, second wave or later random pick","L0 $6D0A, table $6CED"
+$09,OGG,Mapped,First missed cable with stock remaining,B0 $9641
+$0A,OGG,Mapped,First credit and exit update 50,"L0 $62ED, L0 $7212"
+$0B,Control,No reference found,Null speech queue entry,
+$0C,OGG,Mapped,Wave tally entry,L0 $723B
+$0D,OGG,Mapped,Start selection,L0 $6780
+$0E,OGG,Mapped,Odd wave probe entry,L0 $6BFF
+$0F,OGG,Mapped,Even wave probe entry,L0 $6BFA
+$10,OGG,Mapped,"Full transmission, third wave or later random pick","L0 $6D13, table $6CEF"
+$11,OGG,Mapped,"Full transmission, later random pick",table $6CF1
+$12,OGG,Mapped,Odd wave generator loss,B1 $9C4B
+$13,Control,Mapped,Skip pending speech at warnings and defeat,"L0 $6CF3, L0 $72E4, L0 $731F, L0 $735A, L0 $73AA, L0 $73FC, L0 $7434, L0 $ACA0, L0 $ACB3, B1 $94BA, B1 $94C6, B1 $94DA"
+$14,OGG,Mapped,Three letters held,B1 $95BE
+$15,OGG,Mapped,Even wave generator loss,B1 $9C50
+$16,OGG,Mapped,"Full transmission, first wave or later random pick","L0 $6D01, table $6CEB"
+$17,OGG,Mapped,First generator damage before cable use,B1 $9C3C
+$18,OGG,Mapped,Walker entry,L0 $6E3D
+$19,OGG,Mapped,Repeat Hoth projectile impact,B1 $94E4
+$1A,OGG,Mapped,Hoth defeat,"L0 $7308, L0 $7343, L0 $741D"
+$1B,OGG,Mapped,Space defeat,"L0 $7393, L0 $73E5"
+$1C,OGG,Mapped,Wave one asteroid entry,L0 $7126
+$1D,OGG,Mapped,First TIE impact warning,B1 $94BD
+$1E,OGG,Mapped,Post-game Hoth branch at $7491,L0 $7491
+$1F,OGG,Mapped,"Later odd wave asteroid entry, second cue",L0 $7132
+$20,OGG,Mapped,End asteroid launches,L0 $71AF
+$21,OGG,Mapped,Space zero shields,L0 $ACA3
+$22,OGG,Mapped,"Later odd wave asteroid entry, first cue",L0 $712F
+$23,OGG,Mapped,Hideout evacuation,L0 $6F0E
+$24,OGG,Mapped,Falcon entry,L0 $6FB1
+$25,OGG,Mapped,"Phase 3 surviving projectile hit at $94C9, conditional test only",B1 $94C9
+$26,OGG,Mapped,Even wave asteroid entry,L0 $7137
+$27,OGG,Mapped,Repeat space impact warning,B1 $94E9
+$28,OGG,No reference found,,
+$29,OGG,Mapped,Asteroid music,"L0 $711E, table $6441"
+$2A,OGG,Mapped,JEDI set complete,"B1 $95E5, table $643B"
+$2B,OGG,Mapped,Walker music,"L0 $6E3A, table $6443"
+$2C,OGG,Mapped,Falcon music,L0 $6FBD
+$2D,OGG,No reference found,,
+$2E,OGG,Mapped,Probe music,"L0 $6BF0, table $643F"
+$2F,OGG,Mapped,Executor flyby,L0 $6991
+$30,OGG,Mapped,Post-game branch at $7494,L0 $7494
+$31,OGG,Mapped,Initials entry,"L0 $74B6, table $643D"
+$32,OGG,Mapped,Walker proximity,"B0 $914F, B1 $89AA"
+$33,OGG,Mapped,Final generator loss,B1 $9C28
+$34,OGG,No reference found,,
+$35,OGG,Mapped,TIE approach,"B2 $9444, B3 $86E6, B3 $9444"
+$36,Control,Mapped,TIE flyby stop,B3 $8A3D
+$37,OGG,No reference found,,
+$38,OGG,Mapped,Confirm END on roster,L1 $E340
+$39,OGG,Mapped,TIE receding,"B2 $9462, B3 $8704, B3 $9462"
+$3A,OGG,Mapped,Impact and shield loss,"L0 $AC90, B1 $94FE, B2 $9AF3"
+$3B,OGG,Mapped,Projectile or transmission interception and RUB,"L1 $E325, B1 $9527, B3 $9D23"
+$3C,OGG,Mapped,ST and TIE destruction,"B1 $8E75, B3 $8A2D, B3 $8A33"
+$3D,OGG,Mapped,Probe and TIE cannon,"B1 $8F82, B1 $90C6"
+$3E,Control,Mapped,Cannon mask stop,B1 $9524
+$3F,OGG,Mapped,Falcon laser and initials selection,"L1 $E360, B3 $95BA"
+$40,OGG,No reference found,,
+$41,OGG,Mapped,Walker cannon,"B1 $8FEE, B1 $905A"
+$42,OGG,No reference found,,
+$43,OGG,Mapped,Transmission launched,B3 $995A
+$44,Control,Mapped,Last transmission intercepted,B3 $9D20
+$45,OGG,Mapped,Evacuation effect,L0 $6F11
+$46,OGG,Mapped,Transmission received,B1 $9A02
+$47,OGG,Mapped,Executor flyby effect,L0 $6994
+$48,OGG,Mapped,Generator damage,B1 $9C2D
+$49,OGG,Mapped,Rock contact,B2 $9AF6
+$4A,OGG,Mapped,Falcon escape,L0 $71D4
+$4B,OGG,Mapped,Cable launched,B0 $95BA
+$4C,OGG,Mapped,Trick flying,L0 $B649
+$4D,OGG,Mapped,Hoth laser,B3 $95B5
+$4E,OGG,Mapped,Probe destruction,B2 $9327
+$4F,OGG,Mapped,Cable contact,B0 $9927
+$50,OGG,Mapped,JEDI timer warning,B1 $963F
+$51,OGG,Mapped,AT-AT destruction,B0 $904A
